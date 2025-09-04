@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Debasmita\\Downloads\\mysql-connector-java-8.0.18.jar",
+        "Libraries/mysql-connector-java-8.0.18.jar",
+        "BMS.jar",
+        "Libraries/jcalendar-1.4.jar"
+    ]
+}
